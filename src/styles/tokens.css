@@ -1,0 +1,67 @@
+:root {
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Radii hierarchy (R-11: varied by role, never everything pill-shaped) */
+  --radius-frame: 28px;
+  --radius-bezel: 20px;
+  --radius-card: 18px;
+  --radius-row: 14px;
+  --radius-control: 10px;
+  --radius-pill: 9999px;
+
+  /* Motion curve */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Default: Paper theme (derived from avatar crisp paper + ink linework) */
+  --bg-canvas: #f6f4ef;
+  --bg-surface: #ffffff;
+  --bg-recessed: #ece9e1;
+  --bg-elevated: #ffffff;
+  --portrait-stage: radial-gradient(circle at 50% 42%, #f4f1ea 0%, #e4dfd3 100%);
+  --portrait-outline: none;
+
+  --text-primary: #14151e;
+  --text-secondary: #4b4e5c;
+
+  --border-subtle: #dcd7cc;
+  --border-interactive: #75726a;
+
+  --accent: #b83b24;
+  --accent-hover: #9e301c;
+  --accent-ink: #ffffff;
+
+  --houndstooth-a: #14151e;
+  --houndstooth-b: #ffffff;
+
+  --shadow-frame: 0 18px 42px -18px rgba(20, 21, 30, 0.16);
+  --shadow-modal: 0 28px 64px -20px rgba(20, 21, 30, 0.32);
+  --backdrop-scrim: rgba(20, 21, 30, 0.56);
+}
+
+:root[data-theme='ink'] {
+  --bg-canvas: #0e0f14;
+  --bg-surface: #171922;
+  --bg-recessed: #202330;
+  --bg-elevated: #1b1e29;
+  --portrait-stage: radial-gradient(circle at 50% 44%, #353b50 0%, #1d202b 100%);
+  --portrait-outline: drop-shadow(0 0 1px rgba(244, 242, 237, 0.55)) drop-shadow(0 12px 24px rgba(0, 0, 0, 0.45));
+
+  --text-primary: #f4f2ed;
+  --text-secondary: #a8acb8;
+
+  --border-subtle: #2d3142;
+  --border-interactive: #6e748c;
+
+  --accent: #f27457;
+  --accent-hover: #ff876b;
+  --accent-ink: #14151e;
+
+  --houndstooth-a: #f4f2ed;
+  --houndstooth-b: #171922;
+
+  --shadow-frame: 0 20px 44px -18px rgba(0, 0, 0, 0.55);
+  --shadow-modal: 0 28px 68px -16px rgba(0, 0, 0, 0.72);
+  --backdrop-scrim: rgba(6, 7, 10, 0.76);
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+source-assets/
+*.tsbuildinfo
+drive-download-*.zip
+*.local
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

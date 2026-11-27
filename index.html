@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id" data-theme="paper">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Zhou Space</title>
+    <meta
+      name="description"
+      content="Halaman resmi The Zhou Space: kanal video, komunitas Discord, media sosial, dan jalur dukungan kreator."
+    />
+    <meta property="og:title" content="The Zhou Space" />
+    <meta
+      property="og:description"
+      content="Content Creator · Gamer · Streamer. Kumpulan kanal resmi dan jalur dukungan The Zhou Space."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/image/foto.jpg" />
+    <link rel="icon" type="image/jpeg" href="/image/foto.jpg" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('zhou-theme');
+          if (saved === 'paper' || saved === 'ink') {
+            document.documentElement.setAttribute('data-theme', saved);
+          } else if (
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches
+          ) {
+            document.documentElement.setAttribute('data-theme', 'ink');
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'paper');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
